@@ -1,6 +1,6 @@
-# MyShortLink 短链接系统
+<h1 align="center">MyShortLink 短链接系统</h1>
 
-[简体中文](README.md) · [English](README.en.md)
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 ## 项目简介
 MyShortLink 是一个基于 **Spring Boot 3**、**Spring Cloud** 的分布式短链接平台，提供短链生成、跳转、统计、分组管理以及回收站等功能。项目采用微服务架构，使用 **Nacos** 进行服务发现与配置中心，**Sentinel** 进行流量防护，**RocketMQ** 负责异步统计，**Redis** 实现缓存与分布式锁，**ShardingSphere** 完成数据库分片，**MyBatis‑Plus**、**Lombok**、**Knife4j** 等提升开发效率。

@@ -1,6 +1,6 @@
-# MyShortLink
+<h1 align="center">MyShortLink</h1>
 
-[简体中文](README.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 ## Project Overview
 MyShortLink is a distributed URL shortening platform based on **Spring Boot 3** and **Spring Cloud**, offering short-link generation, redirection, analytics, group management, and a recycle bin. It uses a microservices architecture with **Nacos** for service discovery and configuration, **Sentinel** for traffic protection, **RocketMQ** for asynchronous analytics, **Redis** for caching and distributed locks, and **ShardingSphere** for database sharding. **MyBatis-Plus**, **Lombok**, **Knife4j**, and other libraries improve development efficiency.
